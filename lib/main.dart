@@ -108,10 +108,10 @@ class GuessNumberScreen extends StatefulWidget{
 
   setState(() {
     intentosRest--; //Restamos los intentos
-    if(value > randomNumber){ //si se cumple lo agregamos a Mayor que
+    if(value < randomNumber){ //si se cumple lo agregamos a Mayor que
     listaMayores.add(value);
     }
-    else if (value < randomNumber){//si se cumple lo agregamos a Menor que
+    else if (value > randomNumber){//si se cumple lo agregamos a Menor que
       listaMenores.add(value);
     }
     else{
